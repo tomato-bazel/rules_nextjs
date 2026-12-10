@@ -8,4 +8,5 @@ bzl_library(
     name = "defs_bzl",
     srcs = ["defs.bzl"],
     visibility = ["//docs:__pkg__"],
+    deps = ["@aspect_bazel_lib//lib:copy_to_directory"],
 )
