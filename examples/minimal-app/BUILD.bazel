@@ -17,6 +17,8 @@ next_build(
         "package.json",
         "tsconfig.json",
     ],
+    next_bin = ":next_cli",
+    output = "standalone",
     deps = [
         ":node_modules/@types/node",
         ":node_modules/@types/react",
@@ -25,8 +27,6 @@ next_build(
         ":node_modules/react-dom",
         ":node_modules/typescript",
     ],
-    next_bin = ":next_cli",
-    output = "standalone",
 )
 
 # `bazel build //:standalone.bundle` → deployable run tree (pkg_tar/oci input).
