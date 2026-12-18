@@ -22,7 +22,7 @@
 //    and then walks parent dirs from there looking for `node_modules`
 //    — the parents never include the app's `node_modules`, so packages
 //    declared only as `peerDependencies` (e.g. `@mui/material` in
-//    `@savvi-studio/ui`) aren't reachable from inside the store entry.
+//    `@example-app/ui`) aren't reachable from inside the store entry.
 //    Naming the app's node_modules explicitly in `resolve.modules`
 //    lets webpack find them.
 //

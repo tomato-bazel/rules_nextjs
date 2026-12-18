@@ -60,7 +60,7 @@ if (typeof cfg.extends === 'string') {
 // Override `compilerOptions.paths` and `compilerOptions.baseUrl` to
 // empty values. Next.js + webpack pick up tsconfig `paths` via
 // `tsconfig-paths-webpack-plugin` and resolve workspace imports
-// (`@savvi-studio/foo`) to *source* `.ts`/`.tsx` files. Those sources
+// (`@example-app/foo`) to *source* `.ts`/`.tsx` files. Those sources
 // use `.js` extensions in their imports referring to compiled
 // siblings that don't exist next to the source (the Bazel build
 // emits them into `bazel-out/.../bin` instead). Empty paths so
