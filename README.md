@@ -1,3 +1,4 @@
+<!-- Generated from //docs:README.md.tmpl. Edit that file, then: bazel run //docs:module_readme.write -->
 # rules_nextjs
 
 Bazel rules for [Next.js](https://nextjs.org/). Runs `next build` as a
@@ -10,17 +11,17 @@ the `.next/` tree as the declared output.
 
 ## Install
 
-Add the registry to your `.bazelrc`:
+Add the registry to `.bazelrc`. Bazel asks registries in order, so keep it first:
 
 ```
-common --registry=https://raw.githubusercontent.com/fastverk/bazel-registry/main/
+common --registry=https://registry.tbzl.dev/
 common --registry=https://bcr.bazel.build/
 ```
 
-In your `MODULE.bazel`:
+Then in `MODULE.bazel`:
 
-```python
-bazel_dep(name = "rules_nextjs", version = "0.1.0")
+```starlark
+bazel_dep(name = "rules_nextjs", version = "0.3.0")
 ```
 
 You'll also need `aspect_rules_js` (or equivalent) to expose `next` as a `js_binary`-compatible target — this rule consumes the CLI via `next_bin`, doesn't bring its own.
