@@ -10,4 +10,4 @@ bazel_dep(name = "aspect_bazel_lib", version = "2.22.5")
 
 # Dev-only: only loaded by docs/BUILD.bazel and CI.
 bazel_dep(name = "rules_shell", version = "0.6.1", dev_dependency = True)
-bazel_dep(name = "stardoc", version = "0.7.2", dev_dependency = True)
+bazel_dep(name = "rules_readme", version = "0.0.5", dev_dependency = True)
